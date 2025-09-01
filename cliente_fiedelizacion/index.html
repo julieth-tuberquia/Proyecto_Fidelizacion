@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fidelizacion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Barra superior -->
+    <div class="top-bar">
+        <div class="dots left">
+            <span></span><span></span><span></span>
+        </div>
+        <div class="logo">GCO</div>
+        <div class="dots right">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+
+
+    <div class="background-carousel">
+        <div class="slide-track">
+            <div class="slide" style="background-image:url('./imagenes/naf_naf.png');"></div>
+            <div class="slide" style="background-image:url('./imagenes/esprit.png');"></div>
+            <div class="slide" style="background-image:url('./imagenes/chevigñon.png');"></div>
+
+            <div class="slide" style="background-image:url('./imagenes/americanino.png');"></div>
+            <div class="slide" style="background-image:url('./imagenes/AmericaEagle.png');"></div>
+            <div class="slide" style="background-image: url('imagenes/Rifle.png');"></div>
+        </div>
+    </div>
+
+
+    <h1 class="titulo">
+        </h1class>Programa de Fidelidad</h1>
+    <p class="parrafo">Únete a nuestras marcas favoritas y disfruta de beneficios exclusivos</p>
+   
+    <div class="container">
+        <input type="checkbox" id="signup_toggle">
+        <form class="form">
+            <div class="form_front">
+
+                <div class="form_details">Acceso</div>
+                <input placeholder="Nombre" class="input" type="text">
+                <input placeholder="Apellido" class="input" type="text">
+            <input placeholder="Numero" class="input" name="Numero" required>
+
+
+                <button class="btn">Entrar</button>
+                <span class="switch">
+                    <label class="signup_tog" for="signup_toggle">
+                        Registrarse
+                    </label>
+                </span>
+
+            </div>
+
+            <div class="form_back">
+                <div class="form_details">Registro</div>
+
+               <input placeholder="Nombre" class="input" type="text">
+                <input placeholder="Apellido" class="input" type="text">
+                <label for="tipoDoc" class="form_label">Tipo de Documento:</label>
+                <select id="tipoDoc" name="tipoDoc" class="input" required>
+                    <option value="">-- Selecciona --</option>
+                    <option value="CC">Cédula de Ciudadanía</option>
+                    <option value="TI">Tarjeta de Identidad</option>
+                    <option value="CE">Cédula de Extranjería</option>
+                    <option value="PP">Pasaporte</option>
+                    <option value="NIT">NIT</option>
+                </select>
+
+                <input placeholder="Numero" class="input" name="Numero" required>
+
+                <label for="fechaNac" class="form_label">Fecha de Nacimiento:</label>
+                <input type="date" id="fechaNac" name="fechaNac" class="input" required>
+
+                <input placeholder="Direccion" class="input" name="Direccion" >
+
+                <select id="pais" name="pais" class="input" required>
+                    <option value="">-- Selecciona un país --</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="peru">Perú</option>
+                    <option value="costarica">Costa Rica</option>
+                    <option value="venezuela">Venezuela</option>
+                </select>
+
+                
+                <select id="departamento" name="departamento" class="input" required>
+                    <option value="">-- Selecciona un departamento --</option>
+                    <option value="antioquia">Antioquia</option>
+                    <option value="cundinamarca">Cundinamarca</option>
+                    <option value="lima">Lima</option>
+                    <option value="san-jose">San José</option>
+                    <option value="miranda">Miranda</option>
+                </select>
+
+
+                <select id="ciudad" name="ciudad" class="input" required>
+                    <option value="">-- Selecciona una ciudad --</option>
+                    <!--  Colombia -->
+                    <optgroup label="Colombia">
+                        <option value="1">Barranquilla</option>
+                        <option value="2">Bogotá</option>
+                        <option value="3">Bucaramanga</option>
+                        <option value="4">Cali</option>
+                        <option value="5">Cartagena</option>
+                        <option value="6">Cúcuta</option>
+                        <option value="7">Ibagué</option>
+                        <option value="8">Medellín</option>
+                        <option value="9">Montería</option>
+                        <option value="10">Pereira</option>
+                    </optgroup>
+
+                    <!-- Perú -->
+                    <optgroup label="Perú">
+                        <option value="11">Arequipa</option>
+                        <option value="12">Ayacucho</option>
+                        <option value="13">Cajamarca</option>
+                        <option value="14">Chiclayo</option>
+                        <option value="15">Cusco</option>
+                        <option value="16">Huancayo</option>
+                        <option value="17">Iquitos</option>
+                        <option value="18">Lima</option>
+                        <option value="19">Puno</option>
+                        <option value="20">Trujillo</option>
+                    </optgroup>
+
+                    <!-- Costa Rica -->
+                    <optgroup label="Costa Rica">
+                        <option value="21">Alajuela</option>
+                        <option value="22">Cartago</option>
+                        <option value="23">Ciudad Quesada (San Carlos)</option>
+                        <option value="24">Heredia</option>
+                        <option value="25">Liberia</option>
+                        <option value="26">Limón</option>
+                        <option value="27">Nicoya</option>
+                        <option value="28">Puntarenas</option>
+                        <option value="29">San Isidro de El General</option>
+                        <option value="30">San José</option>
+                    </optgroup>
+
+                    <!--  Venezuela -->
+                    <optgroup label="Venezuela">
+                        <option value="31">Barquisimeto</option>
+                        <option value="32">Barcelona</option>
+                        <option value="33">Barinas</option>
+                        <option value="34">Caracas</option>
+                        <option value="35">Ciudad Guayana</option>
+                        <option value="36">Cumaná</option>
+                        <option value="37">Maracaibo</option>
+                        <option value="38">Mérida</option>
+                        <option value="39">Maturín</option>
+                        <option value="40">Valencia</option>
+                    </optgroup>
+                </select>
+
+                <select id="marca" name="marca" class="input" required>
+                    <option value="">-- Selecciona la marca --</option>
+                    <option value="americanino">Americanino</option>
+                    <option value="esprit">Esprit</option>
+                    <option value="naf_naf">Naf Naf</option>
+                    <option value="chevigñon">Chevigñon</option>
+                    <option value="ameriacan eagle">American Eagle</option>
+                </select>
+
+                <button class="btn">Registrarse</button>
+                <label class="signup_tog" for="signup_toggle">
+                    Ya tienes cuenta?
+                </label>
+
+
+            </div>
+
+        </form>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
